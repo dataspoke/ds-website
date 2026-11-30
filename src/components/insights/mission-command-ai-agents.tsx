@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   BriefAndInboxVisual,
   DecisionLineVisual,
@@ -117,6 +118,14 @@ export function MissionCommandArticle() {
         <p>
           That progression is pretty painless, and each stage buys back more of your week with risk you control at each
           step.
+        </p>
+
+        <p>
+          If your team already works in Claude, our{" "}
+          <Link href="/services/claude" className="font-semibold text-primary hover:text-primary/80">
+            Claude Code setup for your team
+          </Link>{" "}
+          puts these habits in place: shared context, clear briefs, and a person approving at the decision line.
         </p>
 
         <div className="mt-4 rounded-2xl bg-ink p-6 text-white sm:p-7">

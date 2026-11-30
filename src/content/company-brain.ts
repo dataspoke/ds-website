@@ -130,6 +130,10 @@ export const COMPANY_BRAIN = {
     { title: "Then connect data", note: "Through an MCP server or API. Read-only first." },
   ],
 
-  serviceText: "Want one set up for your company? See Company brain setup.",
-  serviceLinks: [{ label: "Company brain setup", href: "/services/company-brain" }],
+  serviceText:
+    "Want one set up for your company? See Company brain setup. If your records are scattered across tools, we start with data organization and warehousing.",
+  serviceLinks: [
+    { label: "Company brain setup", href: "/services/company-brain" },
+    { label: "data organization and warehousing", href: "/services/organize" },
+  ],
 };

@@ -8,6 +8,7 @@ import { CtaA } from "@/components/home-a/cta";
 import { LegacyAnchorRedirect } from "@/components/services/legacy-anchor-redirect";
 import { LineTile } from "@/components/services/line-tile";
 import { ServicesHero } from "@/components/services/services-hero";
+import { LinkedText } from "@/components/shared/faq-list";
 import { SETUP_SERVICES } from "@/content/service-catalog";
 import { LINE_PAGE, SERVICE_LINES, SERVICE_PIPELINE, SERVICES_PAGE } from "@/content/services";
 
@@ -49,6 +50,9 @@ export default function ServicesPage() {
             <LineTile key={t.slug} line={t.line} step={t.step} verb={t.verb} blurb={t.blurb} />
           ))}
         </div>
+        <p className="mt-8 text-foreground/85">
+          <LinkedText text={SERVICES_PAGE.industriesNote} links={SERVICES_PAGE.industriesLinks} />
+        </p>
 
         {WORK_PUBLISHED && (
           <Link

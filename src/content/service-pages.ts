@@ -404,11 +404,12 @@ export const SERVICE_PAGE_EXTRAS: Record<ServiceLineSlug, ServicePageExtra> = {
   },
   "ai-implementation": {
     crossLink: {
-      text: "Already working in Claude? See Claude setup and training. Looking for an executive assistant for your own inbox, meetings, and follow-ups? See Personal AI assistant setup. Want your team and your AI working from one written picture of how your company runs? See Company brain setup.",
+      text: "Already working in Claude? See Claude setup and training. Looking for an executive assistant for your own inbox, meetings, and follow-ups? See Personal AI assistant setup. Want your team and your AI working from one written picture of how your company runs? See Company brain setup. Run a contracting or home service company? See our AI-powered analytics for contractors.",
       links: [
         { label: "Claude setup and training", href: "/services/claude" },
         { label: "Personal AI assistant setup", href: "/services/personal-ai-agent" },
         { label: "Company brain setup", href: "/services/company-brain" },
+        { label: "AI-powered analytics for contractors", href: "/industries/home-services" },
       ],
     },
     faqEyebrow: "Questions",

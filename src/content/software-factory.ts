@@ -198,8 +198,11 @@ export const FACTORY_PAGE = {
     "No obligation. You keep the estimate either way.",
   ],
   assessmentNote:
-    "If you want a deeper two-week review of your systems and data first, that is the Data & AI Assessment, scoped on that call.",
-  assessmentLinks: [{ label: "Data & AI Assessment", href: "/approach#assessment" }] satisfies TextLink[],
+    "If you want a deeper two-week review of your systems and data first, that is the Data & AI Assessment, scoped on that call. If your team is not using AI coding assistants yet, we can start with Claude Code and MCP setup.",
+  assessmentLinks: [
+    { label: "Data & AI Assessment", href: "/approach#assessment" },
+    { label: "Claude Code and MCP setup", href: "/services/claude" },
+  ] satisfies TextLink[],
 
   ctaButton: "Book your free AI strategy call",
   ctaSupport:
