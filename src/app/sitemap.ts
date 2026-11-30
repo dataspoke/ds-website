@@ -51,6 +51,9 @@ function pageSources(pagePath: string): string[] {
   if (pagePath === "/insights/company-brain") {
     return ["src/app/insights/company-brain", "src/content/company-brain.ts"];
   }
+  if (pagePath === "/insights/mission-command-ai-agents") {
+    return ["src/app/insights/[slug]", "src/components/insights/mission-command-ai-agents.tsx", "src/components/insights/mission-command-visuals.tsx"];
+  }
   if (pagePath.startsWith("/services/")) {
     return ["src/app/services/[line]", "src/content/services.ts", "src/content/service-pages.ts", "src/components/services"];
   }
@@ -59,7 +62,7 @@ function pageSources(pagePath: string): string[] {
   }
   if (pagePath.startsWith("/work/")) return ["src/app/work/[slug]", "src/components/work"];
   const sources: Record<string, string[]> = {
-    "/": ["src/app/page.tsx", "src/content/home.ts", "src/components/home"],
+    "/": ["src/app/page.tsx", "src/content/home.ts", "src/content/services.ts", "src/content/service-catalog.ts", "src/components/home", "src/components/home-a"],
     "/about": ["src/app/about", "src/content/home.ts", "src/components/home"],
     "/approach": ["src/app/approach", "src/content/approach.ts", "src/components/home"],
     "/contact": ["src/app/contact", "src/components/contact"],
@@ -67,7 +70,7 @@ function pageSources(pagePath: string): string[] {
     "/industries": ["src/app/industries/page.tsx", "src/content/industries.ts", "src/components/industries"],
     "/insights": ["src/app/insights/page.tsx", "src/content/insights.ts", "src/content/company-brain.ts"],
     "/privacy": ["src/app/privacy", "src/content/privacy.ts"],
-    "/services": ["src/app/services/page.tsx", "src/content/services.ts", "src/content/claude-services.ts", "src/content/personal-ai-agent.ts", "src/content/software-factory.ts", "src/content/company-brain-service.ts", "src/content/approach.ts", "src/components/services"],
+    "/services": ["src/app/services/page.tsx", "src/content/services.ts", "src/content/claude-services.ts", "src/content/personal-ai-agent.ts", "src/content/software-factory.ts", "src/content/company-brain-service.ts", "src/content/service-catalog.ts", "src/content/approach.ts", "src/components/services", "src/components/home-a/how-it-works.tsx", "src/components/home-a/cta.tsx", "src/components/home-a/content.ts", "src/components/home-a/illustrations.tsx"],
     "/work": ["src/app/work/page.tsx", "src/components/work", "src/content/case-studies.ts"],
   };
   return sources[pagePath] ?? [`src/app${pagePath}`];
