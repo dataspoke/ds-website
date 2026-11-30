@@ -82,6 +82,8 @@ export interface Industry {
     commonLabel?: string;
     close: string;
   };
+  /** Optional H2 with a short direct answer, shown after the systems section. */
+  answer?: { title: string; body: string };
   stats: { title: string; intro: string; tiles: IndustryStat[]; close: string };
   /** DataSpoke results in this industry, named by industry only. */
   outcomes?: { heading: string; items: string[] };
@@ -756,13 +758,13 @@ export const INDUSTRIES: Industry[] = [
     audienceName: "manufacturers",
     audienceType: "Manufacturers",
     serviceName: "AI and data consulting for manufacturers",
-    metaTitle: "AI and Data for Manufacturers",
+    metaTitle: "Manufacturing Data and AI Consulting",
     metaDescription:
-      "We copy plant data out of validated systems into one place you own, then build scheduling tools, customer portals and dashboards. Free AI strategy call.",
+      "Data and AI consulting for manufacturers nationwide. We connect plant systems across every site, then build dashboards and tools you own. Free AI strategy call.",
     h1: "AI and data consulting for manufacturers: put plant data to work without touching validated systems.",
     definition:
       "DataSpoke is a data and AI consulting firm that works with manufacturers across the United States, including contract and regulated manufacturers. We copy data out of the systems your plant runs into a separate place you own, so validated systems are read from and never written to. Then we build the planning tools, customer portals, dashboards and AI your team runs on. You own every account and every line of code.",
-    lastUpdated: "2026-11-23",
+    lastUpdated: "2026-11-30",
     card: {
       body: "Contract and regulated manufacturers: plant data copied into one place you own, with scheduling tools, a customer portal and dashboards on top.",
     },
@@ -813,6 +815,10 @@ export const INDUSTRIES: Industry[] = [
       common: [],
       close:
         "Tell us what your plant runs on the free AI strategy call, and we check how each system lets data out before we promise anything.",
+    },
+    answer: {
+      title: "Connecting data across several plants",
+      body: "We copy the data from each plant's systems into one place your company owns. Then we match parts, orders and machines across sites, so the same part or order means the same thing at every plant, and one set of dashboards covers them all. We start with one plant and one report, then add the next site.",
     },
     stats: {
       title: "By the numbers",
@@ -901,6 +907,11 @@ export const INDUSTRIES: Industry[] = [
         question: "What does a manufacturing data consultant do?",
         answer:
           "A manufacturing data consultant turns the records spread across a plant's systems into numbers and tools the team can actually use. The systems involved are usually planning, quality, inventory and accounting, and in a regulated plant some of them are validated, so we take copies and leave the originals alone. A first project usually copies the data one tool needs, then builds that tool, such as a scheduling planner that replaces the spreadsheet one person maintains, or a portal where customers find their own certificates.",
+      },
+      {
+        question: "What does manufacturing analytics consulting include?",
+        answer:
+          "It covers three things: connecting plant systems, monitoring the data they produce, and building the analytics your team uses. We connect planning, quality, inventory and machine data into one place you own, matched across every plant. We set up data monitoring that flags a missing feed, a late load or a number that drifts out of range. Then we build the analytics on top, such as output, scrap and on-time shipment dashboards, and the weekly reports plant managers ask for.",
       },
       {
         question: "How do we start?",

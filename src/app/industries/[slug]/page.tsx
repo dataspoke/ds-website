@@ -182,6 +182,13 @@ export default async function IndustryPage({ params }: PageProps<"/industries/[s
         <p className="mt-6 max-w-2xl text-muted-foreground">{industry.systems.close}</p>
       </Section>
 
+      {industry.answer && (
+        <Section className="pt-0 sm:pt-0">
+          <SectionHead title={industry.answer.title} />
+          <p className="mt-6 max-w-2xl text-muted-foreground">{industry.answer.body}</p>
+        </Section>
+      )}
+
       <Section tint>
         <SectionHead title={industry.stats.title} lede={industry.stats.intro} />
         <div
