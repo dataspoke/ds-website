@@ -51,6 +51,9 @@ function pageSources(pagePath: string): string[] {
   if (pagePath === "/insights/company-brain") {
     return ["src/app/insights/company-brain", "src/content/company-brain.ts"];
   }
+  if (pagePath === "/insights/mission-command-ai-agents") {
+    return ["src/app/insights/[slug]", "src/components/insights/mission-command-ai-agents.tsx", "src/components/insights/mission-command-visuals.tsx"];
+  }
   if (pagePath.startsWith("/services/")) {
     return ["src/app/services/[line]", "src/content/services.ts", "src/content/service-pages.ts", "src/components/services"];
   }
