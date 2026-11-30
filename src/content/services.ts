@@ -1,4 +1,4 @@
-import type { Product, ServiceLine, ServiceLineSlug } from "@/types";
+import type { Product, ServiceLine, ServiceLineSlug, TextLink } from "@/types";
 
 // Service copy. Every line and product leads with what changes for the owner,
 // then says what gets built. Technical words are explained where they appear.
@@ -421,6 +421,12 @@ export const SERVICES_PAGE = {
   spokeEyebrow: "Build on it",
   spokeTitle: "Then put it to work.",
   spokeLede: "Fixed scope, price up front. Start with whatever hurts most.",
+  industriesNote:
+    "The same work carries from one industry to the next. See our AI and data consulting by industry, including manufacturing data consulting.",
+  industriesLinks: [
+    { label: "AI and data consulting by industry", href: "/industries" },
+    { label: "manufacturing data consulting", href: "/industries/manufacturing" },
+  ] satisfies TextLink[],
 };
 
 /** The six lines as one pipeline, in the order a client builds them, with a verb and a short outcome each. */
