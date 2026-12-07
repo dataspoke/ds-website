@@ -445,13 +445,13 @@ export const INDUSTRIES: Industry[] = [
     audienceName: "gyms",
     audienceType: "Gyms and fitness businesses",
     serviceName: "AI and data consulting for gyms and fitness businesses",
-    metaTitle: "AI and Data Consulting for Gyms",
+    metaTitle: "Fitness Business Intelligence and AI",
     metaDescription:
-      "We connect Mindbody, payments and accounting, then build a member app in your brand and reports that flag members at risk. Free AI strategy call.",
+      "Business intelligence for gyms and studios. We connect Mindbody, payments and accounting, then build reports that flag members at risk. Free AI strategy call.",
     h1: "AI and data consulting for gyms and fitness: see which members are drifting away while there is time to act.",
     definition:
       "DataSpoke is a data and AI consulting firm that works with gyms and fitness businesses across the United States. We connect your booking system, payments and accounting so every member, visit and payment sits in one place you own. Then we build what the business runs on: a member app in your own brand, reports that flag members drifting away, and views of how each trainer and location is doing. You own every account and every line of code.",
-    lastUpdated: "2026-11-23",
+    lastUpdated: "2026-12-07",
     card: {
       body: "Booking, payments and member records in one place you own, with a member app in your brand and reports that flag members drifting away.",
     },
@@ -503,6 +503,10 @@ export const INDUSTRIES: Industry[] = [
       commonLabel: "Commonly connected",
       close:
         "Running a different booking system? Tell us on the free AI strategy call, and we check how it lets data in and out before we promise anything.",
+    },
+    answer: {
+      title: "Fitness business intelligence and analytics",
+      body: "Fitness business intelligence and analytics means booking, payment and accounting data in one place your gym owns. The reports cover retention, class fill and revenue per member. You can see which members are visiting less while there is still time to reach them.",
     },
     stats: {
       title: "By the numbers",
@@ -591,6 +595,11 @@ export const INDUSTRIES: Industry[] = [
         question: "What is fitness business intelligence, and does a gym need it?",
         answer:
           "It is a clear view of the numbers that keep a gym open: new members, cancellations, how often each member visits, and how each trainer and location is doing. Most gyms already have this data in Mindbody or another booking system, plus their payments, but it is hard to see in one place. We connect it into one view you own, with a list of members whose visits are falling off, so managers can reach them while there is still time.",
+      },
+      {
+        question: "What is business intelligence software for gyms?",
+        answer:
+          "Business intelligence software for gyms turns booking, payment and accounting records into reports an owner can read. It shows retention, class fill and revenue per member, and it flags members whose visits are falling off. We connect the booking system you already run, such as Mindbody, with payments and accounting, and the reports sit in one place your gym owns.",
       },
       {
         question: "How do we start?",
