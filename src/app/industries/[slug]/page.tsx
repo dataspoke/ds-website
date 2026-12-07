@@ -186,6 +186,25 @@ export default async function IndustryPage({ params }: PageProps<"/industries/[s
         <Section className="pt-0 sm:pt-0">
           <SectionHead title={industry.answer.title} />
           <p className="mt-6 max-w-2xl text-muted-foreground">{industry.answer.body}</p>
+          {industry.answer.followUp && (
+            <div className="mt-8 max-w-2xl">
+              <h3 className="text-xl font-bold">{industry.answer.followUp.title}</h3>
+              <ul className="mt-3 grid gap-2">
+                {industry.answer.followUp.items.map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span className="mt-2.5 size-2 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={industry.answer.followUp.link.href}
+                className="mt-4 inline-block py-2 font-semibold text-primary hover:text-primary/80"
+              >
+                {industry.answer.followUp.link.label} &rarr;
+              </Link>
+            </div>
+          )}
         </Section>
       )}
 
