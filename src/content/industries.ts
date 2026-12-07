@@ -127,13 +127,13 @@ export const INDUSTRIES: Industry[] = [
     audienceName: "law firms",
     audienceType: "Law firms",
     serviceName: "AI and data consulting for law firms",
-    metaTitle: "AI and Data Consulting for Law Firms",
+    metaTitle: "Law Firm Business Intelligence",
     metaDescription:
-      "We connect Lawmatics, Clio, your phones and billing, then build intake dashboards and AI drafts a lawyer approves. Nationwide. Free AI strategy call.",
+      "Business intelligence and data analytics for law firms. We connect Clio, Lawmatics, phones and billing into dashboards you own. Free AI strategy call.",
     h1: "AI and data consulting for law firms: every lead, call and matter in one place you own.",
     definition:
       "DataSpoke is a data and AI consulting firm for law firms across the United States. We connect your intake CRM, practice management, phones and accounting so every lead, call and matter sits in one record. Then we build dashboards for intake and revenue by case type, and set up AI that drafts from your firm's own files, with a lawyer approving every word. You own every account and every line of code.",
-    lastUpdated: "2026-11-23",
+    lastUpdated: "2026-12-07",
     card: {
       body: "Intake, phones, practice management and billing in one record you own, with a weekly intake scorecard and AI drafts a lawyer approves.",
     },
@@ -184,6 +184,10 @@ export const INDUSTRIES: Industry[] = [
       common: ["RingCentral", "Zoom", "Fathom", "QuickBooks", "Google Workspace", "Google Ads", "Meta Ads"],
       close:
         "Running something else? Tell us on the free AI strategy call, and we will say plainly whether we have connected it before.",
+    },
+    answer: {
+      title: "Business intelligence and data analytics for law firms",
+      body: "Business intelligence and data analytics for law firms puts intake, matter, billing and phone data on one dashboard the firm owns. You see leads, consultations, signed cases and fees collected, by source and by case type. The dashboard updates from those same records, so the numbers agree from one week to the next.",
     },
     stats: {
       title: "By the numbers",
