@@ -83,7 +83,12 @@ export interface Industry {
     close: string;
   };
   /** Optional H2 with a short direct answer, shown after the systems section. */
-  answer?: { title: string; body: string };
+  answer?: {
+    title: string;
+    body: string;
+    /** Short list under the answer, such as what a quote covers. */
+    followUp?: { title: string; items: string[]; link: TextLink };
+  };
   stats: { title: string; intro: string; tiles: IndustryStat[]; close: string };
   /** DataSpoke results in this industry, named by industry only. */
   outcomes?: { heading: string; items: string[] };
@@ -764,7 +769,7 @@ export const INDUSTRIES: Industry[] = [
     h1: "AI and data consulting for manufacturers: put plant data to work without touching validated systems.",
     definition:
       "DataSpoke is a data and AI consulting firm that works with manufacturers across the United States, including contract and regulated manufacturers. We copy data out of the systems your plant runs into a separate place you own, so validated systems are read from and never written to. Then we build the planning tools, customer portals, dashboards and AI your team runs on. You own every account and every line of code.",
-    lastUpdated: "2026-11-30",
+    lastUpdated: "2026-12-07",
     card: {
       body: "Contract and regulated manufacturers: plant data copied into one place you own, with scheduling tools, a customer portal and dashboards on top.",
     },
@@ -819,6 +824,15 @@ export const INDUSTRIES: Industry[] = [
     answer: {
       title: "Connecting data across several plants",
       body: "We copy the data from each plant's systems into one place your company owns. Then we match parts, orders and machines across sites, so the same part or order means the same thing at every plant, and one set of dashboards covers them all. We start with one plant and one report, then add the next site.",
+      followUp: {
+        title: "What a multi-plant data quote covers",
+        items: [
+          "Which systems we connect at each plant, and how the data comes out of each one.",
+          "The first report every plant shares, such as output, quality or shipments.",
+          "What you own at the end: the accounts, a copy of the plant data, and the report.",
+        ],
+        link: { label: "Get a free estimate", href: "/free-estimate" },
+      },
     },
     stats: {
       title: "By the numbers",
